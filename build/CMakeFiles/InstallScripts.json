@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/user/stenosis_sim/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

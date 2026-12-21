@@ -1,0 +1,3 @@
+/home/user/stenosis_sim/build/CMakeFiles/stenosis_sim.dir
+/home/user/stenosis_sim/build/CMakeFiles/edit_cache.dir
+/home/user/stenosis_sim/build/CMakeFiles/rebuild_cache.dir
