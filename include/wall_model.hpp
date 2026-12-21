@@ -9,8 +9,8 @@ public:
     double pressure(double S) const;
     double area_from_pressure(double p) const;
     double wave_speed(double S) const;
-    double H(double S) const;               // Интеграл Римана ∫ (c(s)/s) ds от S0 до S
-    double area_from_H(double H_val) const; // Обратная функция S(H)
+    double H(double S) const;               // интеграл Римана ∫ (c(s)/s) ds от S0 до S
+    double area_from_H(double H_val) const; // обратная функция S(H)
 
 private:
     double S0_, rho_, c0_, p_ref_;
