@@ -9,7 +9,7 @@ struct TimeSeriesConfig {
     std::string history_csv;
     bool save_animation_frames = false;
     std::string anim_csv;
-    int anim_stride = 10; // Сохранять каждый N-й шаг на последнем периоде
+    int anim_stride = 10;
 };
 
 RunMetrics run_simulation(const Params& p,
