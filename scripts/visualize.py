@@ -3,7 +3,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 from matplotlib.animation import FuncAnimation
 
-# 1. Графики базового расчёта
+# 1. графики
 df = pd.read_csv("results/baseline_history.csv")
 
 fig, axes = plt.subplots(3, 1, figsize=(9, 8), sharex=True)
@@ -30,7 +30,7 @@ plt.tight_layout()
 plt.savefig("results/baseline_plots.png", dpi=150)
 plt.close()
 
-# 2. Анимация течения вдоль сосуда
+# 2. анимация
 anim_df = pd.read_csv("results/baseline_anim.csv")
 times = anim_df["t"].unique()
 
